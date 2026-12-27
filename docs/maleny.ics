@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Maleny Weather Calendar//Open-Meteo//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Maleny Weather
+X-WR-TIMEZONE:Australia/Brisbane
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+BEGIN:VEVENT
+UID:maleny-2026-12-27@weather-calendar.local
+DTSTAMP:20261227T105638Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Rain 0.0 mm | 0% chance | 30/18 C
+DESCRIPTION:Predicted rainfall: 0.0 mm\nChance of precipitation: 0% (maximum probability across the day)\nTemperature range: 18 to 30 C\nForecast source: Open-Meteo\nGenerated: 20261227T105638Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:maleny-2026-12-28@weather-calendar.local
+DTSTAMP:20261227T105638Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Rain 0.0 mm | 80% chance | 30/20 C
+DESCRIPTION:Predicted rainfall: 0.0 mm\nChance of precipitation: 80% (maximum probability across the day)\nTemperature range: 20 to 30 C\nForecast source: Open-Meteo\nGenerated: 20261227T105638Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:maleny-2026-12-29@weather-calendar.local
+DTSTAMP:20261227T105638Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Rain 2.3 mm | 86% chance | 28/21 C
+DESCRIPTION:Predicted rainfall: 2.3 mm\nChance of precipitation: 86% (maximum probability across the day)\nTemperature range: 21 to 28 C\nForecast source: Open-Meteo\nGenerated: 20261227T105638Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:maleny-2026-12-30@weather-calendar.local
+DTSTAMP:20261227T105638Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Rain 0.6 mm | 37% chance | 30/21 C
+DESCRIPTION:Predicted rainfall: 0.6 mm\nChance of precipitation: 37% (maximum probability across the day)\nTemperature range: 21 to 30 C\nForecast source: Open-Meteo\nGenerated: 20261227T105638Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:maleny-2026-12-31@weather-calendar.local
+DTSTAMP:20261227T105638Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Rain 5.8 mm | 70% chance | 31/21 C
+DESCRIPTION:Predicted rainfall: 5.8 mm\nChance of precipitation: 70% (maximum probability across the day)\nTemperature range: 21 to 31 C\nForecast source: Open-Meteo\nGenerated: 20261227T105638Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:maleny-2027-01-01@weather-calendar.local
+DTSTAMP:20261227T105638Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Rain 11.3 mm | 94% chance | 31/20 C
+DESCRIPTION:Predicted rainfall: 11.3 mm\nChance of precipitation: 94% (maximum probability across the day)\nTemperature range: 20 to 31 C\nForecast source: Open-Meteo\nGenerated: 20261227T105638Z
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:maleny-2027-01-02@weather-calendar.local
+DTSTAMP:20261227T105638Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Rain 1.2 mm | 67% chance | 25/18 C
+DESCRIPTION:Predicted rainfall: 1.2 mm\nChance of precipitation: 67% (maximum probability across the day)\nTemperature range: 18 to 25 C\nForecast source: Open-Meteo\nGenerated: 20261227T105638Z
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
