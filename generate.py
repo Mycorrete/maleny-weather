@@ -19,7 +19,7 @@ params = urlencode({
         "temperature_2m_min"
     ),
     "timezone": "Australia/Brisbane",
-    "forecast_days": 7,
+    "forecast_days": 16,
 })
 
 url = "https://api.open-meteo.com/v1/forecast?" + params
