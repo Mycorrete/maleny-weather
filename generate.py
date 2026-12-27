@@ -1,4 +1,3 @@
-sudo tee /opt/weather-calendar/generate.py > /dev/null <<'PY'
 #!/usr/bin/env python3
 
 import json
@@ -95,4 +94,3 @@ content = "\r\n".join(lines) + "\r\n"
 temporary = OUTPUT.with_suffix(".tmp")
 temporary.write_bytes(content.encode("utf-8"))
 temporary.replace(OUTPUT)
-PY
